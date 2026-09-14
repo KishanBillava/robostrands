@@ -1,0 +1,25 @@
+Generation mode: built-in image_gen tool.
+
+Use case: infographic-diagram.
+Asset type: a polished illustrated project explainer for a GitHub README and Devpost submission, landscape 3:2 aspect ratio.
+Create an accessible, professional infographic for "RoboStrands", a working prototype connecting spoken requests to a trained tabletop robot skill using Strands Agents SDK.
+Design: clean warm-white background, deep navy typography, teal flow arrows, orange accents matching the orange cube. Generous whitespace, crisp large readable text, tasteful isometric illustrations of a microphone, local laptop, human keyboard approval, and a small open-frame articulated SO101-style tabletop robot arm with gripper moving an orange cube into a box. This is an illustration, not claimed photographic evidence. No humanoid robot. No invented official logos.
+Header exact text: "RoboStrands"
+Subtitle exact text: "Voice-Guided Robot Skills"
+Small intro exact text: "Speak a request. Review the task. Approve the motion."
+Main central composition: five clearly numbered steps connected sequentially left to right, using two rows only if necessary for readable text:
+1. "Speak" — supporting label "Microphone records on demand"
+2. "Review" — supporting label "Local speech-to-text • Accept transcript"
+3. "Prepare" — supporting label "Strands + Qwen • Describe the trained task"
+4. "Approve" — supporting label 'Type RUN ROBOT'
+5. "Execute" — supporting label "LeRobot + ACT policy • 35-second rollout"
+Visually emphasize the human keyboard approval as a distinct gate before execution. Place an attractive larger tabletop arm illustration near the Execute area showing the orange cube, receiving box, and operator nearby supervising.
+Below the main flow, add a compact confirmation strip: "Confirm the result: cube in box and robot back home."
+Bottom two small explanatory panels:
+"robot_agent.py" with exact supporting text "Agent, task preparation, approval and robot launch"
+"voice_io.py" with exact supporting text "Recording, transcription, transcript review and spoken replies"
+Final modest footer exact text: "One trained skill: orange cube → box → home"
+Accuracy constraints: The preparation tool only describes the task; do not depict it moving the arm or running a simulation. The trained ACT policy controls movement. Human approval must precede robot execution. Do not suggest always-on listening, voice emergency stop, autonomous success verification, arbitrary robot skills, cloud deployment, or safety certification. Avoid tiny text and unnecessary technical detail. Spell RoboStrands exactly.
+
+Final edit prompt:
+Use case: precise-object-edit. In this RoboStrands infographic, change only the small button labeled "Edit" on the laptop screen in step 2 Review to read "Discard". Preserve all other content, text, layout, colors, illustrations, and dimensions exactly. The actual application accepts or discards transcripts; it does not edit them.

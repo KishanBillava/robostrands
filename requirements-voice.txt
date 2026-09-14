@@ -1,0 +1,2 @@
+# Optional CPU speech recognition; typed mode does not need this package.
+faster-whisper>=1.1.0,<2

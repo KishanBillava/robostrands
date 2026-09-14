@@ -1,0 +1,27 @@
+flowchart TD
+    U["Operator: typed request"] --> A["Strands Agent + Qwen via local Ollama"]
+    M["ReSpeaker: on-demand recording"] --> W["base.en speech-to-text on CPU"]
+    W --> K{"Operator accepts transcript?"}
+    K -->|Yes| A
+    K -->|No| J{"Voice attempts remaining?"}
+    J -->|Yes| M
+    J -->|No| X["Exit without robot motion"]
+    A --> T["Fixed preparation tool: task description only"]
+    A --> B["Printed reply and optional local speech"]
+    B --> N{"Task actually prepared?"}
+    T --> N
+    N -->|No, voice mode| J
+    N -->|No, typed mode| X
+    N -->|Yes| D{"Dry-run enabled?"}
+    D -->|Yes| X
+    D -->|No| H{"Operator types RUN ROBOT?"}
+    H -->|No| X
+    H -->|Yes| Q["Unload Qwen; cancel on failure"]
+    Q --> L["Fixed LeRobot launch in conda environment"]
+    C["Camera and robot observations"] --> V["Trained ACT policy on GPU"]
+    L --> V
+    V --> R["SO101: 35-second rollout"]
+    R --> E{"Process completed normally?"}
+    E -->|No| F["Report error or interruption; inspect robot"]
+    E -->|Yes| O["Operator confirms cube in box and return home"]
+    O --> S["Print confirmed or unconfirmed outcome; no auto-retry"]

@@ -1,0 +1,30 @@
+Generation mode: built-in image_gen tool.
+
+Final edit prompt:
+Use case: precise-object-edit. Preserve this infographic's entire layout, all large headings, all explanatory copy, people, robots, palette, and dimensions exactly. Change ONLY the contents of the two laptop displays in panels 1 and 3 for technical accuracy. Panel 1 display: remove all existing commands including ros2, and show a plain dark terminal with these readable lines: "Robot settings", "Camera settings", "Policy checkpoint", "Launch command". These are illustrative labels, no invented executable commands. Panel 3 display: replace the GUI button, mouse pointer and checklist with a clean plain terminal showing exactly "Task prepared", "Type RUN ROBOT to execute", "> RUN ROBOT", "Approved". Use sufficiently large readable monospaced text, teal and white on dark navy. Human approval is by typing into a terminal, not clicking a button. Do not change any other part of the image.
+
+Use case: ads-marketing.
+Asset type: a standalone illustrated pitch slide for the RoboStrands hackathon demo video and GitHub README. Landscape 16:9, high resolution with all text legible when presented.
+Primary request: explain exactly three things: the problem, who it is for, and why it matters.
+Style: polished editorial infographic with warm off-white background, large dark navy sans-serif lettering, orange step-number circles, teal accents, subtle light blue panel backgrounds, rounded panels and attractive isometric illustrations. Match a friendly professional robotics project explainer. Not a photo or real screenshot. Clean, spacious, readable.
+Header exact text: "RoboStrands"
+Subtitle exact text: "Making trained robot skills easier to request"
+Three equal vertical panels across the main body, read left to right. Each has one heading, a large clear illustration, a short bold statement, and the specified supporting text. Do not add other claims.
+Panel 1:
+Heading "1  The problem"
+Bold statement "A trained robot still needs a technical launch."
+Supporting text "Long commands and manual software steps make routine pick-and-place requests cumbersome."
+Illustration: an operator looking at a laptop showing abstract terminal command lines next to an idle small open-frame SO101-style tabletop arm, orange cube and box. Small non-text icons representing robot setup and software windows; no confusing error messages.
+Panel 2:
+Heading "2  Who it’s for"
+Bold statement "Lab technicians and small-workcell operators."
+Supporting text "People who need to run an already-trained robot task while supervising the work."
+Illustration: two adult intended users in a modest laboratory / maker workcell, one technician in a lab coat and one workcell operator in plain workwear, beside a tabletop arm, laptop and microphone. Show as intended audience, not an actual customer deployment. No huge industrial factory, no humanoid robot.
+Panel 3:
+Heading "3  Why it matters"
+Bold statement "Less launch work. Human control."
+Supporting text "Speak a request, review the task, and approve execution from one guided workflow."
+Illustration: an operator at a keyboard with a clear callout "RUN ROBOT", microphone nearby, tabletop arm holding an orange cube over a box. Emphasize human approval and supervision; no shield or safety certification imagery.
+Bottom full-width strip exact text: "Working prototype: orange cube → box → home"
+Small footer exact text: "Built with Strands Agents SDK • Local voice AI • Human approval before motion"
+Accuracy constraints: One currently supported trained robot skill. This does not train robots from speech or generate new motions. Do not imply zero setup, autonomous operation, voice stop during motion, commercial deployment, quantified time savings, guaranteed safety, or validated productivity gains. Benefits are qualitative. No cloud infrastructure, no AWS or other invented official logos. No extra slogans, percentages, tiny paragraphs, or watermarks. Keep wording exactly as supplied and within comfortable margins.
