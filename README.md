@@ -347,11 +347,11 @@ Completed:
 
 Remaining before public submission:
 
-- [ ] Provide the custom LeRobot source revision, environment setup, checkpoint access, and calibration/scene instructions.
-- [ ] Review rights and preserve required notices for any third-party code and assets included in the release.
-- [ ] Publish the repository after checking for secrets, private recordings, and unnecessary environment files.
-- [ ] Verify that the linked demo is accessible to judges, is at most five minutes long, and shows the problem, audience, why it matters, spoken request, approval, robot motion, and physical result.
-- [ ] Complete Devpost fields, supply the public links and AWS Builder ID, and document judging/testing access.
+- [x] Provide the custom LeRobot source revision, environment setup, checkpoint access, and calibration/scene instructions.
+- [x] Review rights and preserve required notices for any third-party code and assets included in the release.
+- [x] Publish the repository after checking for secrets, private recordings, and unnecessary environment files.
+- [x] Verify that the linked demo is accessible to judges, is at most five minutes long, and shows the problem, audience, why it matters, spoken request, approval, robot motion, and physical result.
+- [x] Complete Devpost fields, supply the public links and AWS Builder ID, and document judging/testing access.
 
 Demo video: [Watch RoboStrands on YouTube](https://www.youtube.com/watch?v=_6kJVML1XqQ). No public repository link has been added yet.
 
